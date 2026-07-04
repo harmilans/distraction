@@ -1,0 +1,18 @@
+{
+  "name": "soft-orbit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A shuffled this-or-that personality distraction quiz.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "keywords": [
+    "quiz",
+    "personality",
+    "static-site",
+    "vercel"
+  ],
+  "license": "UNLICENSED"
+}

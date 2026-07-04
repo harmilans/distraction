@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Soft Orbit</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="stage" id="intro-screen">
+        <div class="aurora" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A soft distraction quiz</p>
+          <h1>Soft Orbit</h1>
+          <p class="lede">One hundred tiny this-or-that doors. Pick what feels easier today and get a report card from however far you go.</p>
+          <div class="intro-actions">
+            <button class="primary" id="start-btn">Begin the drift</button>
+            <button class="ghost" id="sample-btn">See the vibe</button>
+          </div>
+        </div>
+        <aside class="intro-card">
+          <div class="mini-orbit" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <p>Shuffled every time</p>
+          <strong>100 prompts</strong>
+          <span>Finish early anytime</span>
+        </aside>
+      </section>
+
+      <section class="quiz hidden" id="quiz-screen" aria-live="polite">
+        <header class="topbar">
+          <button class="icon-button" id="restart-btn" aria-label="Restart quiz" title="Restart">
+            <span aria-hidden="true">R</span>
+          </button>
+          <div class="progress-wrap">
+            <div class="progress-label">
+              <span id="question-count">Question 1 of 100</span>
+              <span id="answered-count">0 answered</span>
+            </div>
+            <div class="progress-track">
+              <div id="progress-bar"></div>
+            </div>
+          </div>
+          <button class="finish" id="finish-btn">Finish now</button>
+        </header>
+
+        <div class="quiz-grid">
+          <aside class="visual-panel">
+            <div class="mood-window" id="mood-window" aria-hidden="true">
+              <span class="sun"></span>
+              <span class="moon"></span>
+              <span class="hill one"></span>
+              <span class="hill two"></span>
+              <span class="spark a"></span>
+              <span class="spark b"></span>
+              <span class="spark c"></span>
+            </div>
+            <div class="trait-meter">
+              <span>inner</span>
+              <div><i id="meter-energy"></i></div>
+              <span>outer</span>
+            </div>
+            <div class="trait-meter">
+              <span>order</span>
+              <div><i id="meter-rhythm"></i></div>
+              <span>flow</span>
+            </div>
+            <div class="trait-meter">
+              <span>dream</span>
+              <div><i id="meter-lens"></i></div>
+              <span>do</span>
+            </div>
+          </aside>
+
+          <article class="question-card">
+            <p class="deck-label" id="deck-label">choose the pull</p>
+            <h2 id="question-text">Would you rather...</h2>
+            <div class="choices" id="choices"></div>
+            <div class="question-actions">
+              <button class="ghost" id="back-btn">Back</button>
+              <button class="ghost" id="skip-btn">Skip</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="report hidden" id="report-screen">
+        <div class="report-hero">
+          <button class="ghost" id="retake-btn">Take a fresh run</button>
+          <p class="eyebrow">Report card</p>
+          <h2 id="type-name">Your type</h2>
+          <p id="type-summary"></p>
+        </div>
+        <div class="report-grid">
+          <article class="report-card score-card">
+            <h3>Score constellation</h3>
+            <div class="radar" id="radar" aria-hidden="true">
+              <i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="p5"></i>
+            </div>
+            <p id="answered-note"></p>
+          </article>
+          <article class="report-card">
+            <h3>Your strongest pulls</h3>
+            <div id="pull-list" class="pull-list"></div>
+          </article>
+          <article class="report-card">
+            <h3>Little care label</h3>
+            <p id="care-label"></p>
+          </article>
+          <article class="report-card">
+            <h3>Today you might enjoy</h3>
+            <p id="ritual"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
